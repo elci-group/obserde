@@ -1,0 +1,17 @@
+[package]
+name = "obserde-compat-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+description = "CLI wrapper around obserde-compat: finds Obserde schema files in a target repository and reports compatibility findings against their previous git revision."
+
+[[bin]]
+name = "obserde-compat"
+path = "src/main.rs"
+
+[dependencies]
+obserde-schema.workspace = true
+obserde-compat.workspace = true
+serde.workspace = true
+serde_json.workspace = true

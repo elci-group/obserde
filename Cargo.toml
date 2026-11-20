@@ -8,6 +8,7 @@ members = [
     "crates/obserde-canonical",
     "crates/obserde-json",
     "crates/obserde-compat",
+    "crates/obserde-compat-cli",
     "crates/obserde-migrate",
     "crates/obserde-padagonia",
 ]
